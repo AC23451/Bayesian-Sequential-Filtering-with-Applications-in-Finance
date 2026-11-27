@@ -1,5 +1,4 @@
 # Bayesian-Sequential-Filtering-with-Applications-in-Finance
-# Bayesian Sequential Filtering with Applications in Finance
 
 Bachelor's Final Year Project — March 2025
 
