@@ -28,7 +28,7 @@ The methodology has potential applications in financial risk management, derivat
 
 ## Repository Contents
 
-- R scripts used for statistical modelling and analysis
+- R scripts used for statistical modelling and analysis in the univariate case
 - Full bachelor's thesis (PDF)
 
 **Language:** R
